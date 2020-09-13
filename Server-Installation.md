@@ -1,6 +1,6 @@
-1. ## Download pack
-1. ## Download forge version:
-1. ## Install forge into a folder
-1. ## Copy config, global_data_pack, and mods folders
-1. ## Delete client-side mods
-1. ## Make a batch file to start the server with 4GB ram
+1. Download pack
+1. Download forge version:
+1. Install forge into a folder
+1. Copy config, global_data_pack, and mods folders
+1. Delete client-side mods
+1. Make a batch file to start the server with 4GB ram
