@@ -9,5 +9,7 @@
 * Ding-\<v\>.jar
 * LetSleepingDogsLie-\<v\>.jar
 * PartyParrots-\<v\>.jar
+Mousetweaks
+
 
 1. Make a batch file to start the server with 4GB ram
