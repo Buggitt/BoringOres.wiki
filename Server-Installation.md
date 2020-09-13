@@ -4,6 +4,10 @@
 1. Copy config, global_data_pack, and mods folders
 1. Delete client-side mods
 
-* borderless-<v>.jar
-* ReAuth-<v>.jar
+* * borderless-<v>.jar
+* * ReAuth-<v>.jar
+* * Ding-<v>.jar
+* * LetSleepingDogsLie-<v>.jar
+* * PartyParrots-<v>.jar
+
 1. Make a batch file to start the server with 4GB ram
