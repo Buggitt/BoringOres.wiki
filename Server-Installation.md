@@ -1,7 +1,7 @@
 1. Download pack
 1. Download forge version:
 1. Install forge into a folder
-1. Copy config, global_data_pack, and mods folders
+1. Copy _config_, _global\_data\_pack_, _scripts_, and _mods_ folders
 1. Delete client-side mods
 
 * borderless-\<v\>.jar
